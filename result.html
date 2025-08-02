@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Case Result</title>
+</head>
+<body>
+    <h1>Case Details</h1>
+    <p><strong>Case Type:</strong> {{ case_type }}</p>
+    <p><strong>Case Number:</strong> {{ case_no }}</p>
+    <p><strong>Filing Year:</strong> {{ filing_year }}</p>
+    <p><strong>Parties:</strong> {{ parties }}</p>
+    <p><strong>Next Hearing Date:</strong> {{ next_hearing }}</p>
+    {% if order_url %}
+        <p><a href="{{ order_url }}" target="_blank">Download Latest Order/Judgment</a></p>
+    {% else %}
+        <p>No recent order/judgment link found.</p>
+    {% endif %}
+    <br>
+    <a href="/">Search another case</a>
+</body>
+</html>

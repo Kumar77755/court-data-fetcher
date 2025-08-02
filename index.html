@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Court Data Fetcher</title>
+</head>
+<body>
+    <h1>Welcome to the Court Data Fetcher</h1>
+    <form method="POST" action="/">
+        <label for="case_type">Case Type:</label>
+        <select name="case_type" id="case_type">
+            <option value="Civil">Civil</option>
+            <option value="Family">Family</option>
+            <option value="Criminal">Criminal</option>
+        </select>
+        <br><br>
+        <label for="case_number">Case Number:</label>
+        <input type="text" name="case_number" id="case_number" required>
+        <br><br>
+        <input type="submit" value="Fetch Case">
+    </form>
+
+    {% if result %}
+        <h2>Result:</h2>
+        <p>{{ result }}</p>
+    {% endif %}
+</body>
+</html>
